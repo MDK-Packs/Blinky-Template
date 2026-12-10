@@ -21,7 +21,6 @@
  *---------------------------------------------------------------------------*/
 
 #include "main.h"
-#include <stdio.h>
 #include "cmsis_os2.h"
 #include "cmsis_vio.h"
 
@@ -46,12 +45,10 @@ __NO_RETURN static void thrLED (void *arg) {
     delay_ms = fast_blink ? 100U : 500U;
     vioSetSignal(vioLED0, vioLEDon);
     g_ledSet = 1U;
-    printf("LED0 On\r\n");
     osDelay(delay_ms);
 
     vioSetSignal(vioLED0, vioLEDoff);
     g_ledSet = 0U;
-    printf("LED0 Off\r\n");
     osDelay(delay_ms);
   }
 }
