@@ -15,7 +15,7 @@ This example demonstrates:
 
 1. Install [Keil Studio for VS Code](https://marketplace.visualstudio.com/items?itemName=Arm.keil-studio-pack) from the
    VS Code marketplace.
-1. On GitHub, click **Use this template** > **Create a new repository**.
+1. On this page, click **Use this template** &raquo; **Create a new repository**.
 1. Choose a repository name and owner, then click **Create repository**.
 1. Clone your new repository and open it in Visual Studio Code.
 
@@ -49,11 +49,20 @@ Then, change the `target-type:/- type` to a new name and enter the correct `devi
 The related tools and software packs are downloaded and installed. Review progress with
 *View - Output - CMSIS Solution*.
 
+> [!ATTENTION]
+> Other changes may be required (for example adaptation of the scatter file). If building the project doe not succeed
+> consider consulting the
+> [CMSIS Developer Assistant](https://marketplace.visualstudio.com/items?itemName=Arm.cmsis-developer-assistant)
+
 ## Implement VIO drivers
 
 If your development board contains a button and an LED,
 [change the software component](https://mdk-packs.github.io/vscode-cmsis-solution-docs/create_app.html#software-components-and-packs)
 to `CMSIS Driver:VIO:Custom`and implement the vio_template.c file to map the virtual I/Os to the physical ones.
+
+> [!NOTE]
+> The [CMSIS Developer Assistant](https://marketplace.visualstudio.com/items?itemName=Arm.cmsis-developer-assistant)
+> can help you with the implementation of the board-specific drivers.
 
 ## Run and debug in Keil Studio
 
