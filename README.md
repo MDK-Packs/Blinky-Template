@@ -49,7 +49,7 @@ Then, change the `target-type:/- type` to a new name and enter the correct `devi
 The related tools and software packs are downloaded and installed. Review progress with
 *View - Output - CMSIS Solution*.
 
-> [!ATTENTION]
+> [!WARNING]
 > Other changes may be required (for example adaptation of the scatter file). If building the project doe not succeed
 > consider consulting the
 > [CMSIS Developer Assistant](https://marketplace.visualstudio.com/items?itemName=Arm.cmsis-developer-assistant)
